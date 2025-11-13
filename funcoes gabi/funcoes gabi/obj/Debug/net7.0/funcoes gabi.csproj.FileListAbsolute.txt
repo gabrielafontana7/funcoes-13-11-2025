@@ -1,0 +1,15 @@
+C:\Users\senai.CEPEAS21103937.000\source\repos\funcoes g\funcoes gabi\funcoes gabi\bin\Debug\net7.0\funcoes gabi.exe
+C:\Users\senai.CEPEAS21103937.000\source\repos\funcoes g\funcoes gabi\funcoes gabi\bin\Debug\net7.0\funcoes gabi.deps.json
+C:\Users\senai.CEPEAS21103937.000\source\repos\funcoes g\funcoes gabi\funcoes gabi\bin\Debug\net7.0\funcoes gabi.runtimeconfig.json
+C:\Users\senai.CEPEAS21103937.000\source\repos\funcoes g\funcoes gabi\funcoes gabi\bin\Debug\net7.0\funcoes gabi.dll
+C:\Users\senai.CEPEAS21103937.000\source\repos\funcoes g\funcoes gabi\funcoes gabi\bin\Debug\net7.0\funcoes gabi.pdb
+C:\Users\senai.CEPEAS21103937.000\source\repos\funcoes g\funcoes gabi\funcoes gabi\obj\Debug\net7.0\funcoes gabi.csproj.AssemblyReference.cache
+C:\Users\senai.CEPEAS21103937.000\source\repos\funcoes g\funcoes gabi\funcoes gabi\obj\Debug\net7.0\funcoes gabi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\senai.CEPEAS21103937.000\source\repos\funcoes g\funcoes gabi\funcoes gabi\obj\Debug\net7.0\funcoes gabi.AssemblyInfoInputs.cache
+C:\Users\senai.CEPEAS21103937.000\source\repos\funcoes g\funcoes gabi\funcoes gabi\obj\Debug\net7.0\funcoes gabi.AssemblyInfo.cs
+C:\Users\senai.CEPEAS21103937.000\source\repos\funcoes g\funcoes gabi\funcoes gabi\obj\Debug\net7.0\funcoes gabi.csproj.CoreCompileInputs.cache
+C:\Users\senai.CEPEAS21103937.000\source\repos\funcoes g\funcoes gabi\funcoes gabi\obj\Debug\net7.0\funcoes gabi.dll
+C:\Users\senai.CEPEAS21103937.000\source\repos\funcoes g\funcoes gabi\funcoes gabi\obj\Debug\net7.0\refint\funcoes gabi.dll
+C:\Users\senai.CEPEAS21103937.000\source\repos\funcoes g\funcoes gabi\funcoes gabi\obj\Debug\net7.0\funcoes gabi.pdb
+C:\Users\senai.CEPEAS21103937.000\source\repos\funcoes g\funcoes gabi\funcoes gabi\obj\Debug\net7.0\funcoes gabi.genruntimeconfig.cache
+C:\Users\senai.CEPEAS21103937.000\source\repos\funcoes g\funcoes gabi\funcoes gabi\obj\Debug\net7.0\ref\funcoes gabi.dll
